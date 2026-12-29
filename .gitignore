@@ -1,0 +1,16 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Simulation files
+sim_build*/
+results.xml
+*.vcd
+*.fst
+
+# Verilator generated files
+obj_dir/
+
+# Backup files
+*.backup
